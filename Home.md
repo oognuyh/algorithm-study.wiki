@@ -1,16 +1,16 @@
 ## Steps
 
-### prerequisite
+### Prerequisite
 
 - upstream: https://github.com/oognuyh/algorithm-study
 - origin: https://github.com/${github.username}/algorithm-study
 - local: your computer directory
 
-### fork 
+### Fork 
 
 - upstream을 fork하여 내 저장소에 추가한다.
 
-### clone
+### Clone
 
 ```bash
 git clone https://github.com/${github.username}/algorithm-study.git
@@ -38,7 +38,7 @@ git pull upstream master
 - upstream의 master branch를 가져와서 병합
 - pull 대신 fetch & merge 명령어 사용 가능
 
-### push
+### Push
 
 ```bash
 git checkout -b ${issue.name}
@@ -66,7 +66,11 @@ git pull upstream master
 
 - Github를 통해 origin의 ${issue.name} branch를 Pull 해달라고 upstream에 요청을 보낸다.
 
+### Code Review 
+
 - 코드 리뷰 후 승인이 되면 upstream의 master branch에 병합됨
+
+### Merge
 
 - 병합 후 git pull upstream master를 통해 최신 데이터 유지하고 다른 문제 풀이
 
