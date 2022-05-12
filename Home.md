@@ -41,18 +41,18 @@ git pull upstream master
 ### push
 
 ```bash
-git checkout -b ${task}
+git checkout -b ${issue.name}
 ```
 
-- origin 저장소에 ${task}이라는 branch를 생성하고 master에서 switch한다.
+- origin 저장소에 ${issue.name}이라는 branch를 생성하고 master에서 switch한다.
 
 ```bash
-git add ./${task}/${github.username}.${file.extension}
-git commit -m "solve ${task} (#${issue.no})"
+git add ./${issue.name}/${github.username}.${file.extension}
+git commit -m "solve ${issue.name} (#${issue.no})"
 git push origin ${task}
 ```
 
-- ${task} 문제를 풀고 커밋 양식에 맞게 작성 후 origin의 ${task} branch로 push
+- ${issue.name} 문제를 풀고 커밋 양식에 맞게 작성 후 origin의 ${issue.name} branch로 push
 - 꼭 해당 파일만 push할 것
 
 
@@ -64,7 +64,7 @@ git pull upstream master
 
 - Pull Request를 생성하기 전에 최신 상태로 만들어 줌
 
-- Github를 통해 origin의 ${task} branch를 Pull 해달라고 upstream에 요청을 보낸다.
+- Github를 통해 origin의 ${issue.name} branch를 Pull 해달라고 upstream에 요청을 보낸다.
 
 - 코드 리뷰 후 승인이 되면 upstream의 master branch에 병합됨
 
