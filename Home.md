@@ -49,7 +49,7 @@ git checkout -b ${issue.name}
 ```bash
 git add ./${issue.name}/${github.username}.${file.extension}
 git commit -m "solve ${issue.name} (#${issue.no})"
-git push origin ${task}
+git push origin ${issue.name}
 ```
 
 - ${issue.name} 문제를 풀고 커밋 양식에 맞게 작성 후 origin의 ${issue.name} branch로 push
