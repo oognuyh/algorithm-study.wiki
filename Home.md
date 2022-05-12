@@ -1,4 +1,4 @@
-## 과정
+## Steps
 
 ### prerequisite
 
@@ -25,10 +25,10 @@ git remote -v
 - 내 원격 상태 확인(연결되어 있는 곳)
 
 ```bash
-git remote set-url upstream https://github.com/oognuyh/algorithm-study.git
+git remote add upstream https://github.com/oognuyh/algorithm-study.git
 ```
 
-- upstream 연결
+- upstream 연결 추가
 
 ```bash
 git pull upstream master
