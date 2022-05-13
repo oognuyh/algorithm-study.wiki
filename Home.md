@@ -63,12 +63,41 @@ git pull upstream master
 ```
 
 - Pull Request를 생성하기 전에 최신 상태로 만들어 줌
-
 - Github를 통해 origin의 ${issue.name} branch를 Pull 해달라고 upstream에 요청을 보낸다.
+- PR 생성 시 Reviewers 선택할 것
 
 ### Code Review 
 
 - 코드 리뷰 후 승인이 되면 upstream의 master branch에 병합됨
+- 코드 리뷰 후 파일 수정이 필요한 경우
+
+```bash
+git pull origin ${changedFile(s)}
+```
+
+- PR 시 Github actions을 통해 formatting을 하기 때문에 다시 가져옴
+
+```bash
+git add ${changedFile(s)}
+```
+
+- 수정이 끝나면 수정된 파일 스테이징
+
+```bash
+git commit -m "fix ${issue.name} (#${issue.no})
+git push origin ${issue.name}
+```
+  
+- 커밋 후 PR을 요청했던 branch에 push하면 알아서 반영됨
+- 만약, 오타 등 실수로 이전 커밋에 덮어씌우고 싶은 경우는 아래의 명령어를 따름
+
+  ```bash
+  git commit --amend
+  git push -f origin ${issue.name}
+  ```
+
+  - 이전 커밋이 push가 되어있기 때문에 강제로 branch에 push함
+  - push 후 에디터가 나오는데 ESC -> : -> wq! 를 순서대로 입력하면 해당 커밋 메세지로 저장되고 진행됨
 
 ### Merge
 
