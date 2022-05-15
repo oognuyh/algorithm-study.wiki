@@ -72,7 +72,7 @@ git pull upstream master
 - 코드 리뷰 후 파일 수정이 필요한 경우
 
 ```bash
-git pull origin ${changedFile(s)}
+git pull origin ${issue.name}
 ```
 
 - PR 시 Github actions을 통해 formatting을 하기 때문에 다시 가져옴
