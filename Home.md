@@ -18,6 +18,11 @@ ${Algorithm Site + problem.no}
 
 - e.g. - https://www.acmicpc.net/problem/2480
 
+#### Label
+
+- Select todo label
+
+
 ## How to submit
 
 ### Prerequisite
