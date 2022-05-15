@@ -1,4 +1,4 @@
-## Steps
+## How to submit
 
 ### Prerequisite
 
