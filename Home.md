@@ -1,3 +1,23 @@
+## How to share problems to solve
+
+### Create new issue as follows
+
+#### Title
+
+```
+${Algorithm Site + problem.no}
+```
+
+- e.g. BOJ2480, LC1204, P1235645, SEA1044
+
+#### Content
+
+```
+- ${problem.link}
+```
+
+- e.g. - https://www.acmicpc.net/problem/2480
+
 ## How to submit
 
 ### Prerequisite
@@ -52,8 +72,12 @@ git commit -m "solve ${issue.name} (#${issue.no})"
 git push origin ${issue.name}
 ```
 
+- 파일명은 ${github.username}.${file.extension}으로 할 것
+- 파일은 ${issue.name} 폴더 아래에 위치할 것(e.g. BOJ2480/oognuyh.kt)
+- 코드 내 package 경로 지울 것 (e.g. <strike>package org.test;</strike>)
+- java의 경우 클래스 명을 ${github.username}으로 변경할 것(e.g. class oognuyh { ... ))
 - ${issue.name} 문제를 풀고 커밋 양식에 맞게 작성 후 origin의 ${issue.name} branch로 push
-- 꼭 해당 파일만 push할 것
+- 해당 파일만 push할 것
 
 
 ### Pull Request
