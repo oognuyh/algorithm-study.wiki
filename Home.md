@@ -18,10 +18,9 @@ ${Algorithm Site + problem.no}
 #### Content
 
 ```
-- ${problem.link}
+### Link
+${problem.link}
 ```
-
-- e.g. - https://www.acmicpc.net/problem/2480
 
 #### Label
 
@@ -84,8 +83,8 @@ git push origin ${issue.name}
 
 - 파일명은 ${github.username}.${file.extension}으로 할 것
 - 파일은 ${issue.name} 폴더 아래에 위치할 것(e.g. BOJ2480/oognuyh.kt)
-- 코드 내 package 경로 지울 것 (e.g. <strike>package org.test;</strike>)
-- java의 경우 클래스 명을 ${github.username}으로 변경할 것(e.g. class oognuyh { ... ))
+- 코드 내 package 경로는 프로젝트 내 경로와 동일 (e.g. package BOJ2480;)
+- java의 경우 클래스 명을 ${github.username}으로 변경할 것(e.g. class ${github.username} { ... ))
 - ${issue.name} 문제를 풀고 커밋 양식에 맞게 작성 후 origin의 ${issue.name} branch로 push
 - 해당 파일만 push할 것
 
