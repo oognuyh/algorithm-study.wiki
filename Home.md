@@ -73,7 +73,7 @@ git pull upstream master
 git checkout -b ${issue.name}
 ```
 
-- origin 저장소에 ${issue.name}이라는 branch를 생성하고 master에서 switch한다.
+- local 저장소에 ${issue.name}이라는 branch를 생성하고 master에서 switch한다.
 
 ```bash
 git add ./${issue.name}/${github.username}.${file.extension}
@@ -95,20 +95,14 @@ git push origin ${issue.name}
 git pull upstream master
 ```
 
-- Pull Request를 생성하기 전에 최신 상태로 만들어 줌
+- Pull Request를 생성하기 전에 최신 상태로 만듦
 - Github를 통해 origin의 ${issue.name} branch를 Pull 해달라고 upstream에 요청을 보낸다.
-- PR 생성 시 Reviewers 선택할 것
+- PR 생성 시 Reviewers 선택
 
 ### Code Review 
 
 - 코드 리뷰 후 승인이 되면 upstream의 master branch에 병합됨
 - 코드 리뷰 후 파일 수정이 필요한 경우
-
-```bash
-git pull origin ${issue.name}
-```
-
-- PR 시 Github actions을 통해 formatting을 하기 때문에 다시 가져옴
 
 ```bash
 git add ${changedFile(s)}
@@ -134,7 +128,30 @@ git push origin ${issue.name}
 
 ### Merge
 
-- 병합 후 git pull upstream master를 통해 최신 데이터 유지하고 다른 문제 풀이
+- upstream 저장소의 master branch에 코드가 병합 후
 
+```bash
+git checkout master
+```
 
+- local 저장소 master branch로 switch
 
+```bash
+git branch -D ${issue.name}
+```
+
+- 해당 문제를 풀었던 local 저장소의 branch 삭제
+
+```bash
+git push origin --delete ${issue.name}
+```
+
+- 해당 문제를 풀었던 origin 저장소의 branch 삭제
+
+```bash
+git pull upstream master
+git push origin master
+```
+
+- local 및 origin 저장소 최신화
+- 새로운 문제 올라오면 [Push](#push) Step부터 다시 시작
