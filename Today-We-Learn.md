@@ -1,5 +1,5 @@
 ### Table of contents
-1. 시간 복잡도 및 디버깅
+1. [시간 복잡도 및 디버깅](https://github.com/oognuyh/algorithm-study/wiki/%EC%8B%9C%EA%B0%84-%EB%B3%B5%EC%9E%A1%EB%8F%84-%EB%B0%8F-%EB%94%94%EB%B2%84%EA%B9%85)
 1. 배열과 리스트
 1. 구간 합
 1. 투 포인터
