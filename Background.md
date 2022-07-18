@@ -1,31 +1,33 @@
-## How to share problems to solve
+### How to share problems to solve
 
-### Create new issue as follows
+1. Click issue tab
+1. Click New Issue
+1. Click Get started next to the type of New problem issue
+1. Type a title and link
+    1. Title should be as follows
+    ```
+    ${Algorithm Site + problem.no}
+    ```
+    - Alogrithm Sites
+    - Baekjoon Online Judge(BOJ)
+    - Programmers(P)
+    - SW Expert Academy(SEA)
+    - LeetCode(LC)
+    - e.g. BOJ2480, LC1204, P1235645, SEA1044
+    1. Link should be as follows
+    
+1. Select todo label
+1. Click Submit new issue
 
 #### Title
 
-```
-${Algorithm Site + problem.no}
-```
 
-- Alogrithm Sites
-  - Baekjoon Online Judge(BOJ)
-  - Programmers(P)
-  - SW Expert Academy(SEA)
-  - LeetCode(LC)
-- e.g. BOJ2480, LC1204, P1235645, SEA1044
-
-#### Content
+#### Link
 
 ```
 ### Link
 ${problem.link}
 ```
-
-#### Label
-
-- Select todo label
-
 
 ## How to submit
 
