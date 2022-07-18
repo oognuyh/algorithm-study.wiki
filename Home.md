@@ -1,7 +1,7 @@
 ### Table of contents
 1. [Background](https://github.com/oognuyh/algorithm-study/wiki/Background)
-    1. [How to ]()
-    1. [How to ]()
+    1. [How to share problems to solve]()
+    1. [How to submit]()
 1. [시간 복잡도 및 디버깅](https://github.com/oognuyh/algorithm-study/wiki/%EC%8B%9C%EA%B0%84-%EB%B3%B5%EC%9E%A1%EB%8F%84-%EB%B0%8F-%EB%94%94%EB%B2%84%EA%B9%85)
 1. [배열과 리스트](https://github.com/oognuyh/algorithm-study/wiki/%EB%B0%B0%EC%97%B4%EA%B3%BC-%EB%A6%AC%EC%8A%A4%ED%8A%B8)
 1. 구간 합
